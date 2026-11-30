@@ -1,0 +1,14 @@
+{
+  "name": "dof-audio",
+  "version": "1.0.0",
+  "description": "DOF.AUDIO WhatsApp Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "pino": "latest",
+    "qrcode-terminal": "latest"
+  }
+}
